@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafafa">
+  <title>Nicolas Suarez — Diseño gráfico y desarrollo web</title>
+  <meta name="description" content="Portfolio de Nicolas Suarez. Diseño gráfico para clubes de fútbol, vóley y pádel, sitios web para comercios, sistemas y software a medida.">
+  <link rel="icon" type="image/svg+xml" href="./assets/ns.svg">
+  <link rel="preload" href="./assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/nudo.webp" as="image">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./trabajos.js" defer></script>
+  <script src="./portfolio.js" defer></script>
+</head>
+<body id="inicio">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="folder" viewBox="0 0 24 24">
+      <path d="M3 8V6a2 2 0 012-2h5l2.2 2.5H19a2 2 0 012 2V18a2 2 0 01-2 2H5a2 2 0 01-2-2V8Zm0 1h18"/>
+    </symbol>
+    <symbol id="globe" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.25"/><ellipse cx="12" cy="12" rx="4.25" ry="9.25"/><path d="M3 12h18"/>
+    </symbol>
+    <symbol id="play" viewBox="0 0 24 24">
+      <path d="M7 4.5v15l12-7.5z" fill="currentColor"/>
+    </symbol>
+    <symbol id="expand" viewBox="0 0 24 24">
+      <path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5"/>
+    </symbol>
+    <symbol id="mail" viewBox="0 0 24 24">
+      <rect x="2.5" y="4.5" width="19" height="15" rx="3"/>
+      <path d="m3 6.5 8 6a1.8 1.8 0 0 0 2 0l8-6"/>
+    </symbol>
+    <symbol id="image-plus" viewBox="0 0 24 24">
+      <path d="M12.5 3.5h-7a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2V12M16 6h6M19 3v6M4 17l4-4 3 3 4-5 5 6"/>
+      <circle cx="9" cy="8.5" r="1.5"/>
+    </symbol>
+    <symbol id="burst" viewBox="0 0 32 32">
+      <g stroke-width="4.3" stroke="currentColor" stroke-linecap="butt">
+        <path id="rays" d="M16 0v32M0 16h32"/>
+        <use href="#rays" transform="rotate(30 16 16)"/>
+        <use href="#rays" transform="rotate(60 16 16)"/>
+      </g>
+    </symbol>
+    <symbol id="close" viewBox="0 0 24 24">
+      <path d="m6 6 12 12M6 18 18 6"/>
+    </symbol>
+  </svg>
+  <a class="skip" href="#proyectos">Ir a los proyectos</a>
+  <header class="wrap masthead">
+    <a class="brand" href="#inicio" aria-label="Nicolas Suarez, inicio">
+      <img src="./assets/ns.svg" alt="" width="62" height="35">
+    </a>
+    <nav aria-label="Navegación principal" id="navigation">
+      <a href="#inicio" aria-current="location">Inicio</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#webs">Webs</a>
+      <a href="#sobre-mi">Sobre mí</a>
+    </nav>
+    <a class="contact-link pill" href="#contacto">
+      <svg class="icon" aria-hidden="true"><use href="#mail"/></svg>
+      Contacto
+    </a>
+    <button type="button" class="menu-toggle" aria-controls="navigation" aria-expanded="false" aria-label="Abrir menú">
+      <span></span><span></span>
+    </button>
+  </header>
+  <main>
+    <section class="wrap hero" aria-labelledby="name">
+      <div class="intro">
+        <p class="edition"><svg class="burst" aria-hidden="true"><use href="#burst"/></svg>Portfolio 2026</p>
+        <h1 id="name">Nicolas<br>Suarez.</h1>
+        <p class="role">Diseño gráfico, desarrollo web<br> y software a medida.</p>
+      </div>
+      <div class="sculpture" aria-hidden="true">
+        <img src="./assets/nudo.webp" alt="" fetchpriority="high" width="1402" height="1122">
+      </div>
+    </section>
+    <section class="wrap work" id="proyectos" aria-labelledby="work-heading">
+      <div class="work-top">
+        <h2 id="work-heading" tabindex="-1">Proyectos</h2>
+        <a class="all-folders pill" href="#proyectos" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#folder"/></svg>Todas las carpetas
+        </a>
+      </div>
+      <div id="subgroups" role="group" aria-label="Filtrar dentro de la carpeta" hidden></div>
+      <span role="status" id="result" class="sr-only"></span>
+      <div class="gallery folders" id="gallery"></div>
+      <noscript>Activá JavaScript para recorrer las carpetas.</noscript>
+    </section>
+    <section class="wrap websites" id="webs" aria-labelledby="web-heading">
+      <h2 id="web-heading">Webs</h2>
+      <div class="web-grid">
+        <a class="web-card" href="https://www.lamilagrosavm.com.ar/" target="_blank" rel="noopener noreferrer" aria-label="Visitar La Milagrosa en otra pestaña">
+          <span class="web-shot"><img src="./webs/milagrosa.jpg" loading="lazy" alt="Portada de la pizzería La Milagrosa" width="1265" height="626"></span>
+          <span class="web-caption"><strong>La Milagrosa</strong><span class="visit"><svg class="icon" aria-hidden="true"><use href="#globe"/></svg>Visitar sitio</span></span>
+        </a>
+        <a class="web-card" href="https://optica-roverso.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Óptica Roverso en otra pestaña">
+          <span class="web-shot"><img src="./webs/roverso.jpg" loading="lazy" alt="Portada del catálogo de Óptica Roverso" width="1265" height="715"></span>
+          <span class="web-caption"><strong>Óptica Roverso</strong><span class="visit"><svg class="icon" aria-hidden="true"><use href="#globe"/></svg>Visitar sitio</span></span>
+        </a>
+      </div>
+    </section>
+    <section class="wrap about" id="sobre-mi" aria-labelledby="about-heading">
+      <h2 id="about-heading">Sobre mí</h2>
+      <div class="bio">
+        <p>Soy Nicolas, tengo 21 años y me dedico al diseño gráfico y al desarrollo de sitios web, sistemas y software.</p>
+        <p>Creé sitios web que los comercios usan todos los días. También trabajé con clubes de fútbol, vóley y pádel, diseñando placas para anunciar partidos y flyers para sus redes.</p>
+      </div>
+    </section>
+  </main>
+  <footer id="contacto">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <p class="edition"><svg class="burst" aria-hidden="true"><use href="#burst"/></svg>Contacto</p>
+          <h2>Hablemos.</h2>
+        </div>
+        <address>
+          <a href="mailto:nicosuarez170605@gmail.com"><span>Email</span>nicosuarez170605@gmail.com</a>
+          <a href="https://wa.me/5492665263564" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span>+54 9 266 526 3564</a>
+          <a href="https://www.instagram.com/nicosuaarez/" target="_blank" rel="noopener noreferrer"><span>Instagram personal</span>@nicosuaarez</a>
+          <a href="https://www.instagram.com/apiceagency__/" target="_blank" rel="noopener noreferrer"><span>Instagram agencia</span>@apiceagency__</a>
+        </address>
+      </div>
+      <div class="colophon">
+        <p>© 2026 Nicolas Suarez</p>
+        <a href="#inicio">Volver al inicio</a>
+      </div>
+    </div>
+  </footer>
+
+  <template id="folder-template">
+    <a class="folder">
+      <img loading="lazy" alt="">
+      <span class="folder-label">
+        <strong></strong>
+        <span class="quantity"><svg class="icon" aria-hidden="true"><use href="#folder"/></svg><span></span></span>
+      </span>
+    </a>
+  </template>
+
+  <template id="card-template">
+    <article class="card">
+      <button type="button" class="show-project" aria-haspopup="dialog">
+        <span class="art">
+          <img loading="lazy" decoding="async" alt="">
+          <span class="play" hidden><svg class="icon" aria-hidden="true"><use href="#play"/></svg></span>
+        </span>
+        <span class="caption">
+          <strong></strong>
+          <span class="details"></span>
+        </span>
+      </button>
+    </article>
+  </template>
+
+  <dialog id="project" aria-labelledby="project-title">
+    <button type="button" class="close" aria-label="Cerrar" autofocus>
+      <svg class="icon" aria-hidden="true"><use href="#close"/></svg>
+    </button>
+    <div class="preview">
+      <img id="full-image" alt="">
+      <video id="movie" controls playsinline preload="none" hidden></video>
+      <button type="button" id="zoom" aria-label="Ampliar imagen" aria-pressed="false" title="Ampliar imagen">
+        <svg class="icon" aria-hidden="true"><use href="#expand"/></svg>
+      </button>
+    </div>
+    <div class="project-info">
+      <div class="album-nav" hidden>
+        <button type="button" id="prev">Anterior</button>
+        <span id="slide-number"></span>
+        <button type="button" id="next">Siguiente</button>
+      </div>
+      <div class="project-text">
+        <p class="details" id="project-type"></p>
+        <h2 id="project-title"></h2>
+        <p id="slide-title" aria-live="polite" aria-atomic="true"></p>
+      </div>
+      <button type="button" id="edit">
+        <svg class="icon" aria-hidden="true"><use href="#image-plus"/></svg>
+        <span>Cargar imagen</span>
+      </button>
+    </div>
+    <form id="editor" hidden>
+      <p id="note">Esta vista previa se guarda solo en este navegador.</p>
+      <label>Imagen <span>(JPG, PNG o WebP, hasta 12 MB)</span>
+        <input type="file" accept="image/jpeg,image/png,image/webp" id="file">
+      </label>
+      <label>Título
+        <input id="title" type="text" required maxlength="70" autocomplete="off" pattern=".*\S.*">
+      </label>
+      <p class="error" role="alert" hidden></p>
+      <div class="actions">
+        <button type="button" id="restore" hidden>Restaurar original</button>
+        <button type="button" id="cancel">Cancelar</button>
+        <button type="submit" class="pill">Guardar</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
